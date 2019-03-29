@@ -12,9 +12,6 @@ En plus de remettre en cause la légitimité du processus électoral dans les **
 
 Ces **moyens** sont aussi divers que les acteurs qu'ils peuvent - et cherchent à - influencer. Falsification et diffusion de documents, "fuites" organisées, harponnage, partage massif de contenu polarisant - autant de mécanismes et d'outils reposant sur les **nouvelles technologies de l'information et de la communication**. A l'ère de la _digital diplomacy_, une solution appropriée et efficace se doit d'être (aussi) **numérique**.
 
-[ _Dans ce contexte, le mandat de l'Ambassadeur français pour le Numérique, à savoir la détermination de la pertinence  et de la faisabilité "_d’outils logiciels dans la détection, le suivi et l’investigation des manipulations de la transmission d’informations sur les réseaux sociaux_", prend tout son sens._
-_Face à une menace qui pour le CAPS "_vise à miner les fondements de notre démocratie et donc, in fine, de notre sécurité_", une réaction est évidemment essentielle et nécessaire. Mais l'anticipation s'est révélée être tout aussi importante et pour ce faire, des outils de compréhension et d'analyse appropriés sont indispensables._ ]
-
 Notre initiative comprend donc des **outils** purement informatiques et numériques, permettant d'identifier rapidement les comptes inauthentiques et les campagnes de désinformation - en particulier sur les réseaux sociaux. Dans ce processus, seules des données agrégées seront traitées, dans le respect et la promotion des libertés individuelles et de la **transparence**. 
 
 Cela ne signifie pas que la réponse numérique doit être unique et nue. Au contraire, elle a besoin d'être **accompagnée d'effort humain** et complémentée par l'action d'agents civils, privés, gouvernementaux, médiatiques avec la collaboration de chercheurs, d'opérateurs de plateformes, etc. 
