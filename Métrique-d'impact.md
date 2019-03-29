@@ -2,4 +2,4 @@ Il est difficile d'évaluer précisément la quantité de nouvelles (authentique
 
 Cette multiplication de l'information va de pair avec celle de la diffusion massive de nouvelles manipulées, dont l'impact sociétal, s'il est difficile à mesurer, est néanmoins impossible à négliger. Il semble raisonnable de considérer que cet impact va croissant avec le degré d'importance de la nouvelle en question, ainsi qu'avec sa capacité à convaincre - et donc à fédérer.
 
-Le succès de notre initiative pourra ainsi se mesurer au vu la **réduction** opérée **de la proportion moyenne quotidienne de désinformation à laquelle un individu est confronté** ; et qu'il juge à la fois **crédible ** et **importante**. 
+Le succès de notre initiative pourra ainsi se mesurer au vu la **réduction** opérée ** de la proportion moyenne quotidienne de désinformation à laquelle un individu est confronté** ; et qu'il juge à la fois **crédible ** et **importante**. 
