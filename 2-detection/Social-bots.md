@@ -146,6 +146,7 @@ Wider information on the PegaBot initiative can be found [here](https://www.yout
 [Botson](http://botson.net) was created in San Francisco by engineer and data enthusiast Will Johnson and writer Andy Jiang.
 
 * **What ?**
+
 Botson is a navigator (Chrome) extension based on Botometer. Once installed, it thus requires authentification through a Twitter account.
 From then on, the user will see that on its Twitter newsfeed, "_tweets from accounts that have received a “botˮ high score will be blurred and covered with information about that account_", namely this sentence: "We are XX% confident that this tweet is from a bot." (the percentage being the account's Botometer score).
 
