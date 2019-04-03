@@ -160,7 +160,7 @@ Speaking more broadly, the website of Botson explains its engagementin the fight
 
 * **For whom ?**  
 
-Botson is open to everyone. As the extension relies on Botometer, it can be used on the condition of haveing an activated Twitter account. Moreover, as a specific Chrome extension, one must have installed Chrome as an Internet navigator. 
+Botson is open to everyone. As the extension relies on Botometer, it can be used on the condition of having an activated Twitter account. Moreover, as a specific Chrome extension, one must have Chrome installed as an Internet navigator. 
 
 
 
