@@ -139,6 +139,33 @@ According to official communication, "_in two days, the project has gone viral i
 More technical information can be found [here](https://github.com/AppCivico/spottingbot/tree/master/documentation). 
 Wider information on the PegaBot initiative can be found [here](https://www.youtube.com/watch?v=wRfFalcGEoo) and [here](https://pegabot.com.br/).
 
+### 6. Botson
+
+* **By whom ?**
+
+[Botson](http://botson.net) was created in San Francisco by engineer and data enthusiast Will Johnson and writer Andy Jiang.
+
+* **What ?**
+Botson is a navigator (Chrome) extension based on Botometer. Once installed, it thus requires authentification through a Twitter account.
+From then on, the user will see that on its Twitter newsfeed, "_tweets from accounts that have received a “botˮ high score will be blurred and covered with information about that account_", namely this sentence: "We are XX% confident that this tweet is from a bot." (the percentage being the account's Botometer score).
+
+Botson also offers a basic overview of metrics of the accounts scored (number of accounts checked and number of bots detected).
+
+The code of Botson is accessible in open source.
+
+* **What for ?**
+
+The main goal of Botson is to detect Twitter bots in users' newsfeeds and then inform said users about the content they are exposed to through their Twitter newsfeeds. It can be considered as a form of media literacy action.
+Speaking more broadly, the website of Botson explains its engagementin the fight against disinformation and the threat information manipulation can represent : "_Now, more than ever in our history, we must be ruthless in discerning the legitimacy of our information. This chrome extension is one step towards a future where bipartisan beliefs and values can co-exist supported by constructive dialogue based on a single reality._"
+
+* **For whom ?**  
+
+Botson is open to everyone. As the extension relies on Botometer, it can be used on the condition of haveing an activated Twitter account. Moreover, as a specific Chrome extension, one must have installed Chrome as an Internet navigator. 
+
+
+
+
+
 
 
 - Avec deux modes (90k avec 93% fiabilité / 15 min ou 180 avec 91% fiabilité / 15 min) : https://tweetbotornot.mikewk.com
