@@ -112,12 +112,37 @@ As explained in its description, this tool is meant to be used "_to provide some
 
 This tool is open to any Twitter user. Since it uses Botometer, an activated Twitter account is required.
 
+### Spottingbot (by PegaBot)
+
+
+* **By whom ?**
+
+Spottingbot is a project based in Rio, Brazil, relying on and inspired by Botometer. Along with a media literacy campaign, it is the second main part of the [PegaBot](www.pegabot.com.br)(Portuguese for Bot Buster) initiative, launched by the [Institute of Technology and Society of Rio de Janeiro](https://itsrio.org/pt/home/) (ITS Rio), the [Instituto Equidade & Tecnologia](https://tecnologiaequidade.org.br/) and [AppCívico](https://appcivico.com/pt/), a tech company focused on human rights and the use of technology to impulse social change that works with civil society organizations, private actors, politicians and governmental agents on solving social issues.
+
+* **What ?**
+
+Created at the end of 2018, the online platform PegaBot allowed its users to analyze the "_probability of whether a social profile is a bot or not_". Using Botometer, its experimental and open-source online tool spottingbot welcomes collaboration and indexes information on Twitter accounts ("user", "friend", "network", "temporal", "total") to help determine their authenticity.
+
+* **What for ?**
+
+The Twitter description of PegaBot soberly explains that the goal of the program is to help users verify if a Twitter account is a bot or not. 
+However, both the online tool and the media literacy campaign aim at educating and raising awareness "_on how bots and social media manipulation are related_". 
+
+* **For whom ?**  
+
+Given the early stage of the project, it is difficult to assess exactly the crowd it aims, however it is supposed to be open to everyone.
+
+* **Additional information**
+
+According to official communication, "_in two days, the project has gone viral in Brazil and it has been accessed by more than 200 thousand people, demonstrating there is a large demand for awareness regarding how manipulation in social media occurs_". 
+
+More technical information can be found [here](https://github.com/AppCivico/spottingbot/tree/master/documentation). 
+Wider information on the PegaBot initiative can be found [here](https://www.youtube.com/watch?v=wRfFalcGEoo) and [here](https://pegabot.com.br/).
 
 
 
 - Avec deux modes (90k avec 93% fiabilité / 15 min ou 180 avec 91% fiabilité / 15 min) : https://tweetbotornot.mikewk.com
 - Extension navigateur qui recouvre les tweets de bots pour un compte perso : https://github.com/lambtron/botson-extension / http://botson.net
-- Au Brésil, projet récent bien soutenu : https://pegabot.com.br. Source : https://github.com/AppCivico/spottingbot.
 - DeBot : https://www.cs.unm.edu/~chavoshi/debot/. Propriétaire, refuse d'ouvrir le code source "because the method has been patented".
 - Projets d'étudiants : https://github.com/jubins/MachineLearning-Detecting-Twitter-Bots, https://github.com/alexander-hamme/Twitter_Bot_Detector, https://github.com/eldinsahbaz/TwitterBotDetection
 - Datasets : https://botometer.iuni.iu.edu/bot-repository/datasets.html, https://github.com/eldinsahbaz/TwitterBotDetection/tree/master/DataSet
