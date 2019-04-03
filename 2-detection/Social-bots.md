@@ -112,7 +112,7 @@ As explained in its description, this tool is meant to be used "_to provide some
 
 This tool is open to any Twitter user. Since it uses Botometer, an activated Twitter account is required.
 
-### Spottingbot (by PegaBot)
+### 5. Spottingbot (by PegaBot)
 
 
 * **By whom ?**
