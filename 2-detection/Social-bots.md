@@ -112,8 +112,9 @@ As explained in its description, this tool is meant to be used "_to provide some
 
 This tool is open to any Twitter user. Since it uses Botometer, an activated Twitter account is required.
 
-- Le plus commun, avec une API : Botometer, https://botometer.iuni.iu.edu/
-- Bots qui exposent Botometer sur Twitter : @probabot_, @StattoBot
+
+
+
 - Avec deux modes (90k avec 93% fiabilité / 15 min ou 180 avec 91% fiabilité / 15 min) : https://tweetbotornot.mikewk.com
 - Extension navigateur qui recouvre les tweets de bots pour un compte perso : https://github.com/lambtron/botson-extension / http://botson.net
 - Au Brésil, projet récent bien soutenu : https://pegabot.com.br. Source : https://github.com/AppCivico/spottingbot.
