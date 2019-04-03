@@ -34,8 +34,33 @@ The only data stored by Botometer is "_the account's ID, scores, and any feedbac
 It is not possible for Botometer to make requests on behalf of a user after this user has left the site. However, granting permission to Botometer to block or unfollow users enables posting and profile updates. 
 
 
+### 2. TruthNest
 
+* **By whom ?**
 
+[TruthNest ](https://www.truthnest.com/) is an initiative of the [Athens Technology Center](https://www.atc.gr/) (ATC) and its [innovation lab](http://ilab.atc.gr/). ATC is the project coordinator of the [Social Observatory for Disinformation and Social Media Analysis (SOMA)](http://www.disinfobservatory.org/).
+
+ATC works on fighting disinformation and TruthNest is one of its two main tools - alongside [Truly Media](http://www.truly.media/) - destined to content verification.  Its research is financed by the European Commission and it benefits from funding from Google's Digital News Initiative.
+
+* **What ?**
+
+TruthNest is a tool for "_deep Twitter analytics_". Through an app, it allows users to identify suspicious accounts by giving the profile a score reflecting its probability of being automated.
+It relies on key performance indicators (KPIs), metrics regarding the **activity** (tweeting density, hashtags, preferred users...) , the **network** (growth pattern, activity of the main followers...) and the degree of **influence** (likes and replies received, mentions, context, referrers...) of the account. 
+
+* **What for ?**
+
+Like Botometer, TruthNest allow its users to determine as accurately as possible whether a Twitter account is automated or human. 
+Its possible use for journalists in the verification process of shared content, sources and accounts on Twitter is highlighted in its official description, as well as its benchmarking and influence indentification potentials.
+Mainly, its goal is to inform users of suspicious activity of accounts they’re interested in. More than a detection tool, it also allows its users to monitor accounts in almost-real time and to produce then export analyses reports. 
+
+* **For whom ?**  
+
+To use TruthNest, one needs to sign in with a Twitter account. 
+The tool is described as open to a variety of actors, from independant "curious individual[s]" to journalists, investigators and marketing professionals.
+
+* **Additional information**
+
+TruthNest costs from 9€ (gives 20 credits, which translates into 20 analyses) to 149€ (500 credits). 
 
 
 - Le plus commun, avec une API : Botometer, https://botometer.iuni.iu.edu/
