@@ -89,7 +89,7 @@ Being a public Twitter account, this tool is open to any Twitter user.
 
 Creator Keith Collins has a similar project, also using Botometer, called "node-botometer". More information available [here](https://github.com/keithcollins/node-botometer). 
 
-### @StattoBot 
+### 4. @StattoBot 
 
 * **By whom ?**
 
