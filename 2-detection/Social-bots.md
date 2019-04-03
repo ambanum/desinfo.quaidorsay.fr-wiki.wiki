@@ -62,6 +62,55 @@ The tool is described as open to a variety of actors, from independant "curious 
 
 TruthNest costs from 9€ (gives 20 credits, which translates into 20 analyses) to 149€ (500 credits). 
 
+### 3. @probabot_
+
+* **By whom ?**
+
+This [tool](https://twitter.com/probabot_) was created by web developer and journalist [Keith Collins](https://twitter.com/collinskeith), currently working for The New York Times regarding finances, tech and media matters, among others.
+
+* **What ?**
+
+As its Twitter description explains, @probabot_ is a "_bot that hunts bots_". It focuses on accounts tweeting about politics that have a Botometer score above 69%. The @probabot account has almost 2 000 followers. 
+
+The bot regularly published its results following this format:
+name of the account + "has a Botometer score of 94.2%, suggesting the account is probably a bot (or bot-assisted)" + status of the account (activated or suspended).
+
+Although the bot account signed in on Twitter in January 2017, it stopped its activity mid-May 2018.
+
+* **What for ?**
+
+This tool automatically assessed the probability of automation of specific accounts (see above).
+
+* **For whom ?**  
+
+Being a public Twitter account, this tool is open to any Twitter user. 
+
+* **Additional information**
+
+Creator Keith Collins has a similar project, also using Botometer, called "node-botometer". More information available [here](https://github.com/keithcollins/node-botometer). 
+
+### @StattoBot 
+
+* **By whom ?**
+
+The @StattoBot [account](https://twitter.com/StattoBot) is anonymous. However, it quotes in its pinned tweet (here used as a longer description) Caroline Orr (@RVAwonk), Ben Nimmo (@benimmo), Andrew Weisburd (@webradius), James Patrick (@J_amesp) and the OSoMe (@truthyatindiana) as references. It is located in the United Kingdom.
+
+* **What ?**
+
+This tool is itself a bot and was likely created in October 2017 (date of its first logging on Twitter).
+It works as an interface system. To obtain the probability of an account being a bot, the user only has to adress a tweet to @StattoBot mentioning the name of the account she or he wishes to investigate but without taggin it. The format used should thus be "@StattoBot AccountName". 
+
+The bot will then reply in two tweets, one with basic statistics on the account (date of creation, total number of tweets, number of daily tweets, number of followers and followees),  and another giving the Botometer score of the account.
+
+However, @StattoBot is only partially automated, as it regularly shares and publishes written content, mostly updating the situation of the tool.
+
+* **What for ?**
+
+As explained in its description, this tool is meant to be used "_to provide some statistics which might help you in forming a judgement_" as to whether an account is fake or automated, or not.
+
+* **For whom ?**  
+
+This tool is open to any Twitter user. Since it uses Botometer, an activated Twitter account is required.
 
 - Le plus commun, avec une API : Botometer, https://botometer.iuni.iu.edu/
 - Bots qui exposent Botometer sur Twitter : @probabot_, @StattoBot
