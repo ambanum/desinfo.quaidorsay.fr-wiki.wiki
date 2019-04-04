@@ -1,4 +1,4 @@
-# Data sources that can serve as a base for fact-checking
+# Data sources that can be used as a base for fact-checking
 
 ## FR
 
