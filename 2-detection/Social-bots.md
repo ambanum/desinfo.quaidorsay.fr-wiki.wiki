@@ -188,7 +188,7 @@ Overall, the fast model is correct **91.9%** of the time._
 
 * **What for ?**
 
-The main goal of the tweetbotornot() function is to determine the probability for a Twitter account to be a bot as accurately as possible.
+The main goal of the tweetbotornot() function is to determine the probability that a Twitter account is a bot or not as accurately as possible.
 
 **For whom ?**  
 
@@ -201,7 +201,7 @@ However, the tool relies on Twitter’s API - meaning that users must be authori
 
 
 
-- Avec deux modes (90k avec 93% fiabilité / 15 min ou 180 avec 91% fiabilité / 15 min) : https://tweetbotornot.mikewk.com
+
 - DeBot : https://www.cs.unm.edu/~chavoshi/debot/. Propriétaire, refuse d'ouvrir le code source "because the method has been patented".
 - Projets d'étudiants : https://github.com/jubins/MachineLearning-Detecting-Twitter-Bots, https://github.com/alexander-hamme/Twitter_Bot_Detector, https://github.com/eldinsahbaz/TwitterBotDetection
 - Datasets : https://botometer.iuni.iu.edu/bot-repository/datasets.html, https://github.com/eldinsahbaz/TwitterBotDetection/tree/master/DataSet
