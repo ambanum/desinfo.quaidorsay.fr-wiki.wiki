@@ -1,6 +1,6 @@
 # Crowdsourcing
 
-Since disinformation is targeted at individuals, can be micro-targeted, and can be done in a hidden fashion in order to avoid exposure of the manipulation techniques, it may be useful to open “tipping” contact points so that any netizen can report what they have seen.
+Since disinformation is targeted at individuals, can be micro-targeted, and can be done in a hidden fashion in order to avoid exposure of the manipulation techniques, it may be useful to open “tipping” contact points so that any netizen can report what they she or he has seen.
 
 The usefulness of this crowdsourcing, and most of all its signal-vs-noise ratio, has not been publicly evaluated yet.
 
