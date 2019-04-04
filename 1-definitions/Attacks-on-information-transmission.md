@@ -1,11 +1,11 @@
-# Attaques sur la transmission de l'information
+# Attacks on information transmission
 
-## Empêcher de communiquer
+## Prevent and hinder communication 
 
-- Flood sur un hashtag (exemple : Mexico uprisings yt:HvzR9gJNHok#13:25).
-- Créer des faux doublons de hashtags avec une typo pour en diminuer l'importance.
+- Flood on a hashtag (for instance: Mexico uprisings yt:HvzR9gJNHok#13:25).
+- Create fake hashtags similar to the one targeted but with a typo to diminish the magnitude of the original hashtag.
 
-## Booster un contenu
+## Boost specific content
 
-- Mentionner un utilisateur influent de manière coordonnée jusqu'à ce qu'il s'intéresse à un contenu et le retransmette (sans nécessairement relire) (yt:HvzR9gJNHok).
-- RT après quelques secondes un contenu publié par un compte légitime (yt:HvzR9gJNHok#46:23).
+- Tag or mention an influential user in a synchronized and repeated way until she or he takes an interest in the content and shares it - without necessarily (proof-)reading it. (yt:HvzR9gJNHok).
+- Retweet content published or shared by an authentic and legitimate account only after a few seconds (yt:HvzR9gJNHok#46:23).
