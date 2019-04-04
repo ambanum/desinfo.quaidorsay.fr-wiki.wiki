@@ -254,10 +254,10 @@ More information can be found in this [repository](https://github.com/eldinsahba
 
 ### API Twitter
 
-- Permet de block/mute/report.
-- Permet d'obtenir les trends autour d'un point géographique.
-- Niveau enterprise : permet de suivre les favs / RT / commentaires des tweets publics.
-- Si cela rend des informations disponibles à des entités gouvernementales, il faut le signaler et il y a une revue manuelle.
+The Twitter API allows users to block, mute or even report accounts. It also can be used to get trends in a specific geographic area. 
+On a corporate level, one interesting aspect of the API can be its ability to show - and thus allow users to monitor - data regarding favorites, retweets of, and comments on public tweets. 
+
+However, if data is made available to governmental entities, the situation has to be reported and manually reviewed. 
 
 ## Reddit
 
