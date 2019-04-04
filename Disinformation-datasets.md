@@ -13,6 +13,7 @@ Plusieurs datasets Twitter et Reddit sont explorables en ligne via https://www.i
 - [Elections Integrity official dataset](https://about.twitter.com/en_us/values/elections-integrity.html#data): IRA, Iran.
 - [200 000 Russian troll tweets](https://www.nbcnews.com/tech/social-media/now-available-more-200-000-deleted-russian-troll-tweets-n844731) by NBC.
 - [OSoMe](https://botometer.iuni.iu.edu/bot-repository/datasets.html).
+- https://github.com/eldinsahbaz/TwitterBotDetection/tree/master/DataSet
 
 ### Reddit
 
