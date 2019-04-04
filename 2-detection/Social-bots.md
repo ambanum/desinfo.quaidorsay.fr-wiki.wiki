@@ -4,8 +4,6 @@ Almost every available and open detection tool to be found relies on Twitter's A
 
 ## Twitter
 
-**Table des matières**
-
 * [1. Botometer](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Social-bots#1-botometer)
 * [2. TruthNest](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Social-bots#2-truthnest) 
 * [3.@probabot_](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Social-bots#3-probabot_)
