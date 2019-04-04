@@ -225,9 +225,8 @@ Any Twitter user with an API key can use DeBot. See more [here](https://github.c
 
 
 
-- DeBot : https://www.cs.unm.edu/~chavoshi/debot/. Propriétaire, refuse d'ouvrir le code source "because the method has been patented".
 - Projets d'étudiants : https://github.com/jubins/MachineLearning-Detecting-Twitter-Bots, https://github.com/alexander-hamme/Twitter_Bot_Detector, https://github.com/eldinsahbaz/TwitterBotDetection
-- Datasets : https://botometer.iuni.iu.edu/bot-repository/datasets.html, https://github.com/eldinsahbaz/TwitterBotDetection/tree/master/DataSet
+
 
 ### API Twitter
 
