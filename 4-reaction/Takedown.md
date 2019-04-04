@@ -11,7 +11,7 @@ Finally, from a pragmatic point of view, it is complex and cumbersome to take co
 However, there are cases where disinformation goes beyond being misleading, and can be qualified as unacceptable (hate speech, threats…). Two options exist: in the first case, the speech is restricted by the social network operator’s terms of service. In that case, a direct flagging with the operator should be sufficient to have it removed. Alternatively, if that type of speech is illegal in your jurisdiction, you will have to identify the point of contact that can act quickly and notify the operator through its dedicated channel.
 
 
-## France
+## In France
 
-- [PointDeContact.net](https://www.pointdecontact.net/cliquez-signalez/) : association financée par les membres et l'UE, dont les membres sont les opérateurs.
-- [PHAROS](https://internet-signalement.gouv.fr).
+- [PointDeContact.net](https://www.pointdecontact.net/cliquez-signalez/) is an association funded by EU Member States and institutions. Its members are also its operatives. 
+- [PHAROS](https://internet-signalement.gouv.fr)
