@@ -261,4 +261,22 @@ However, if data is made available to governmental entities, the situation has t
 
 ## Reddit
 
-- https://github.com/Sam-DevZ/BotDetection-Algorithm
+### 1. BotDetection
+
+* **What ?**
+
+BotDetection (repository available [here](https://github.com/Sam-DevZ/BotDetection-Algorithm) ) is a "_Reddit bot that detects other bots_". 
+
+It works thanks to a basic feed-forward Artifical Neural Network (ANN) "_that can be used to detect comment spambots on Reddit_". Using machine-learning, BotDetection can classify "_most users with high confidence_".
+Users can open the _detector.py_ interface and run the _isABot_ function with any username. They will then be provided with a number ranking from 0 to 1 representing "_how much the Neural Network thinks the user is a bot_".
+
+* **What for ?**
+
+The first mission of the tool is basic bot detection upon user request.
+
+* **For whom ?**  
+
+BotDetection is free and its code is open source.
+
+However, to use this tool, one needs to have previously installed softwares like PRAW (Python Reddit API Wrapper), NLTK (Natural Language Toolkit) and [SciPy](https://www.scipy.org/), and also needs to know a little bit about code (especially Python).
+
