@@ -237,7 +237,7 @@ This [project](https://github.com/alexander-hamme/Twitter_Bot_Detector) uses the
 
 After manually collecting Twitter profiles (real users and bots) and listing checked bots on a wiki (botwiki.org) and a Twitter bot repository (Twitter.com/botally/lists/omnibots/members), students wrote a script "_to harvest each users’ profile and posts via the Twitter API_". They then extracted data (followers count, friends count, favorites count, name, created date, screen name, tweets, tweet frequency, lexical diversity, sentiment etc) to try and classify the accounts as bots or authentic.
 
-More information can be found in this [repository](https://github.com/eldinsahbaz/TwitterBotDetection)
+More information can be found in this [repository](https://github.com/eldinsahbaz/TwitterBotDetection).
 
 
 ### API Twitter
