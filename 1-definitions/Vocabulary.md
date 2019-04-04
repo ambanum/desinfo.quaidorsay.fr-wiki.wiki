@@ -11,3 +11,14 @@ Disinformation is a form of information manipulation. It relies on the spread of
 - If that campaign is supported by a foreign actor, it is called _interference_.
 - If it is organised by a foreign actor, it is called an _attack_.
 - The organic spread of the payload by nationals of the target country (or countries) is called a _success_ of the campaign.
+
+
+## Fact-checking
+
+## Debunk
+
+## Watch
+
+## Troll
+
+## Meddling (ingérence)
