@@ -21,4 +21,4 @@ Disinformation is a form of information manipulation. It relies on the spread of
 
 ## Troll
 
-## Meddling (ingérence)
+## Interference
