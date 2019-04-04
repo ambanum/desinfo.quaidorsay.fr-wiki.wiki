@@ -5,7 +5,7 @@ While this can lead to innovation, it is certainly not the fastest way to detect
 
 Moreover, these tools entirely depend on access to social networks data - which is not easily  provided - and needs regular maintenance to be kept functional.
 
-## Corporate tools
+## Commercial tools
 
 ### 1. [Crowdtangle](https://www.crowdtangle.com/)
 
