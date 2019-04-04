@@ -163,6 +163,38 @@ Speaking more broadly, the website of Botson explains its engagementin the fight
 
 Botson is open to everyone. As the extension relies on Botometer, it can be used on the condition of having an activated Twitter account. Moreover, as a specific Chrome extension, one must have Chrome installed as an Internet navigator. 
 
+### 7. tweetbotornot
+
+* **By whom ?**
+
+[Tweetbotornot](https://tweetbotornot.mikewk.com/) was developed by assistant Professor at the University of Missouri and Journalism and Data science student Michael W. Kearney.
+
+* **What ?**
+
+Tweetbotornot is not exactly a tool but an R package (including reproducible R code, documentation and explanations on its reusable R functions, tests and data sets). It uses machine learning to classify Twitter accounts as bots or authentic. 
+
+The **function tweetbotornot()** works on the basis of Twitter screen names or user IDs that the tweetbotornot user wishes to investigate. 
+It also accepts data returned by [rtweet](https://rtweet.info/) (a tool able to search users and tweets using specific hashtags, measure frequency of said tweets, find trends, get timelines, get a list of all the accounts a user follows or of the accounts following a user, etc.) functions.
+
+It computes **users-level data** (bio, location, number of followers and friends, etc.) as well as **data concerning tweets** (number of hashtags, mentions, capital letters, etc. in a user’s most recent 100 tweets). 
+
+It then displays the screen name, the user ID and the **probability of the account being a bot** (from 0 to 1). 
+
+Because it uses Twitter's API, the maximum number of estimates per 1/4 hour is only 180. However, it is possible to use tweetbotornot's **fast model**, which only uses users-level data in order to  estimate up to 90 000 accounts per 15 minutes. Yet, it is unfortunately less accurate. As explained by the developer: 
+
+_The **default** model is **93.53% accurate when classifying bots** and 95.32% accurate when classifying non-bots. The **fast** model is **91.78% accurate when classifying bots** and 92.61% accurate when classifying non-bots.
+Overall, the default model is correct **93.8%** of the time.
+Overall, the fast model is correct **91.9%** of the time._
+
+* **What for ?**
+
+The main goal of the tweetbotornot() function is to determine the probability for a Twitter account to be a bot as accurately as possible.
+
+**For whom ?**  
+
+The package can easily be downloaded and used by dilettantes as well as professionals.
+However, the tool relies on Twitter’s API - meaning that users must be authorized to interact with it, which can be done by signing into Twitter  while working in an interactive session of R. 
+
 
 
 
