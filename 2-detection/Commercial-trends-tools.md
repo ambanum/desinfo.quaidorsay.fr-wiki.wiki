@@ -1,4 +1,4 @@
-# Social networks trends detection and following tools 
+# Tools to detect and follow trends on social networks 
 
 Some actors still consider creating their own detection tools. 
 While this can lead to innovation, it is certainly not the fastest way to detect disinformation. 
