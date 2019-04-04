@@ -2,9 +2,9 @@
 
 ## FR
 
-- Datagora
-- data.gouv.fr
+- [Datagora](https://datagora.fr/)
+- [data.gouv.fr](https://www.data.gouv.fr/fr/)
 
 ## EU
 
-- https://www.ednh.news/fr/
+- [European Data News Hub](https://www.ednh.news/fr/)
