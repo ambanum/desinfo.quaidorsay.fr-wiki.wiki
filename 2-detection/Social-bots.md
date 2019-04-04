@@ -203,7 +203,7 @@ However, the tool relies on Twitter’s API - meaning that users must be authori
 
 * **What ?**
 
-DeBot is real-time bot detection system using an [API](https://github.com/nchavoshi/debot_api). Although its code is not available in open source because it was patented, it is explained that DeBot relies on activity indicators of Twitter accounts and presumably bots networks. 
+DeBot is a real-time bot detection system using an [API](https://github.com/nchavoshi/debot_api). Although its code is not available in open source as the method has been patented, it is explained that DeBot relies on activity indicators of Twitter accounts and presumably bots networks. 
 
 The system "_reports and archives thousands of bot accounts_" daily and offers on-demand bot detection. DeBot users can send a maximum of fifty daily requests based on a Twitter screen name (@xxxx) and either a topic, a location or a set of users.
 
