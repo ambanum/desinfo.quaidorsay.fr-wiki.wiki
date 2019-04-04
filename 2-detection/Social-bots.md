@@ -221,13 +221,23 @@ Any Twitter user with an API key can use DeBot. See more [here](https://github.c
 
 "_DeBot is an unsupervised method capable of detecting bots in a parameter-free fashion. In March 2017, DeBot has collected over 730K unique bots._"
 
+### Student projects and others
 
+* **Unnamed machine-learning-based bot-detecting algorithm**
 
+This algorithm was written in 2017 based on the Twitter Bot program, which produces automated posts, spams and follows Twitter users. It uses machine learning to determine whether an account on Twitter is a bot or not, on the basis of selected features. It has an AUC over 95%.
 
+More information can be found in this [repository](https://github.com/jubins/MachineLearning-Detecting-Twitter-Bots).
 
+* **Twitter Bot Detector**
 
+This [project](https://github.com/alexander-hamme/Twitter_Bot_Detector) uses the Twitter API to collect tweets within the United States and analyze them "_using algorithms based on posting times and other factors to determine probability of each user being a bot_".
 
-- Projets d'étudiants : https://github.com/jubins/MachineLearning-Detecting-Twitter-Bots, https://github.com/alexander-hamme/Twitter_Bot_Detector, https://github.com/eldinsahbaz/TwitterBotDetection
+* **TwitterBotDetection**
+
+After manually collecting Twitter profiles (real users and bots) and listing checked bots on a wiki (botwiki.org) and a Twitter bot repository (Twitter.com/botally/lists/omnibots/members), students wrote a script "_to harvest each users’ profile and posts via the Twitter API_". They then extracted data (followers count, friends count, favorites count, name, created date, screen name, tweets, tweet frequency, lexical diversity, sentiment etc) to try and classify the accounts as bots or authentic.
+
+More information can be found in this [repository](https://github.com/eldinsahbaz/TwitterBotDetection)
 
 
 ### API Twitter
