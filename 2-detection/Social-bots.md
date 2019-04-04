@@ -1,6 +1,6 @@
 # Detection tools
 
-Almost every available and open detection tool to be found relies on Twitter's API or use Twitter data. In the rather recent field of bot detection, it seems that social media platforms other than Twitter have been left aside.
+Almost every available and open detection tool to be found relies on Twitter's API or uses Twitter data. In the rather recent field of bot detection, it seems that social media platforms other than Twitter have been left aside.
 
 ## Twitter
 
