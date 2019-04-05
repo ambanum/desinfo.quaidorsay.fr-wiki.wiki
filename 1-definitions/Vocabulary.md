@@ -1,5 +1,9 @@
 # Vocabulary
 
+## Information manipulation
+
+Intentional and massive dissemination of false or biased news for hostile political purposes, including  the weakening or destabilization of democratic debate [(1)]().
+
 ## Disinformation
 
 Disinformation is a form of information manipulation. It relies on the spread of deliberately false or misleading information with the aim of producing an effect. It is not to be mistaken for misinformation, which is unintentional.
@@ -12,13 +16,25 @@ Disinformation is a form of information manipulation. It relies on the spread of
 - If it is organised by a foreign actor, it is called an _attack_.
 - The organic spread of the payload by nationals of the target country (or countries) is called a _success_ of the campaign.
 
-
 ## Fact-checking
 
-## Debunk
+Process of verifying the veracity of facts presented as truthful.
 
-## Watch
+## Debunking
+
+Process of proving that an idea or a myth is factually wrong. Unfortunately, debuking is understandably inefficient when facing conspiracy theories.
 
 ## Troll
 
+Web user who posts provocative messages, content or comments in forums or speech areas on the Internet to cause disruption and/or to amuse her/himself.
+
 ## Interference
+
+Exogenous information manipulation orchestrated within a State by foreign State actors.
+
+## Fake news
+
+Not necessarily false (actually, it is rarely purely fabricated) but rather falsified, counterfeit, or forged information [(1)].
+
+
+1. Source: J.-B. Jeangène Vilmer, A. Escorcia, M. Guillaume, J. Herrera, Information Manipulation: A Challenge for Our Democracies, report by the Policy Planning Staff (CAPS) of the Ministry for Europe and Foreign Affairs and the Institute for Strategic Research (IRSEM) of the Ministry for the Armed Forces, Paris, August  2018.
