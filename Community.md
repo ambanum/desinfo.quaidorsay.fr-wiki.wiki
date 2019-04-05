@@ -20,9 +20,9 @@ This is a factchecking and debunking platform for all of the French broadcasting
 
 Debunk is a Lithuanian-born initiative that aims to "_unite the media, the society and the state to fight against disinformation_".
 
-### 2. [**EUvsDisinfo**](https://euvsdisinfo.eu/) and its very active Twitter account [@EUvsDisinfo](https://twitter.com/EUvsDisinfo) 
+### 2. [**EUvsDisinfo**](https://euvsdisinfo.eu/) 
 
-Both focus on "pro-Kremlin" disinformation campaigns. Their fact-checking articles are produced, published and shared almost daily and are accessible to all.
+Both EUvsDisinfo and its very active Twitter account [@EUvsDisinfo](https://twitter.com/EUvsDisinfo) focus on "pro-Kremlin" disinformation campaigns. Their fact-checking articles are produced, published and shared almost daily and are accessible to all.
 
 ### 3. [**FactCheck EU**](https://factcheckeu.info/fr/) 
 
