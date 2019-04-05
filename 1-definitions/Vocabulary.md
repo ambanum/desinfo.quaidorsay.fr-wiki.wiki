@@ -36,5 +36,4 @@ Exogenous information manipulation orchestrated within a State by foreign State 
 
 Not necessarily false (actually, it is rarely purely fabricated) but rather falsified, counterfeit, or forged information [(1)].
 
-
-1. Source: J.-B. Jeangène Vilmer, A. Escorcia, M. Guillaume, J. Herrera, Information Manipulation: A Challenge for Our Democracies, report by the Policy Planning Staff (CAPS) of the Ministry for Europe and Foreign Affairs and the Institute for Strategic Research (IRSEM) of the Ministry for the Armed Forces, Paris, August  2018.
+### 1. Source: J.-B. Jeangène Vilmer, A. Escorcia, M. Guillaume, J. Herrera, Information Manipulation: A Challenge for Our Democracies, report by the Policy Planning Staff (CAPS) of the Ministry for Europe and Foreign Affairs and the Institute for Strategic Research (IRSEM) of the Ministry for the Armed Forces, Paris, August  2018.
