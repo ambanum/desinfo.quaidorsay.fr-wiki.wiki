@@ -2,7 +2,7 @@
 
 ## Information manipulation
 
-Intentional and massive dissemination of false or biased news for hostile political purposes, including  the weakening or destabilization of democratic debate [(1)]().
+Intentional and massive dissemination of false or biased news for hostile political purposes, including  the weakening or destabilization of democratic debate [(1)](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Vocabulary#1-source-j-b-jeang%C3%A8ne-vilmer-a-escorcia-m-guillaume-j-herrera-information-manipulation-a-challenge-for-our-democracies-report-by-the-policy-planning-staff-caps-of-the-ministry-for-europe-and-foreign-affairs-and-the-institute-for-strategic-research-irsem-of-the-ministry-for-the-armed-forces-paris-august--2018).
 
 ## Disinformation
 
@@ -34,6 +34,7 @@ Exogenous information manipulation orchestrated within a State by foreign State 
 
 ## Fake news
 
-Not necessarily false (actually, it is rarely purely fabricated) but rather falsified, counterfeit, or forged information [(1)].
+Not necessarily false (actually, it is rarely purely fabricated) but rather falsified, counterfeit, or forged information [(1)](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Vocabulary#1-source-j-b-jeang%C3%A8ne-vilmer-a-escorcia-m-guillaume-j-herrera-information-manipulation-a-challenge-for-our-democracies-report-by-the-policy-planning-staff-caps-of-the-ministry-for-europe-and-foreign-affairs-and-the-institute-for-strategic-research-irsem-of-the-ministry-for-the-armed-forces-paris-august--2018).
 
-### 1. Source: J.-B. Jeangène Vilmer, A. Escorcia, M. Guillaume, J. Herrera, Information Manipulation: A Challenge for Our Democracies, report by the Policy Planning Staff (CAPS) of the Ministry for Europe and Foreign Affairs and the Institute for Strategic Research (IRSEM) of the Ministry for the Armed Forces, Paris, August  2018.
+### (1)
+Source: J.-B. Jeangène Vilmer, A. Escorcia, M. Guillaume, J. Herrera, Information Manipulation: A Challenge for Our Democracies, report by the Policy Planning Staff (CAPS) of the Ministry for Europe and Foreign Affairs and the Institute for Strategic Research (IRSEM) of the Ministry for the Armed Forces, Paris, August  2018.
