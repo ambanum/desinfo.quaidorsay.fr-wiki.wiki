@@ -71,7 +71,33 @@ Both EUvsDisinfo and its very active Twitter account [@EUvsDisinfo](https://twit
 
 ### 3. [**FactCheck EU**](https://factcheckeu.info/fr/) 
 
-This is an alliance of thirteen European media.
+#### By whom ?
+
+FactCheck EU was built on an initiative of International Fact-Checking Network (IFCN) members by the French newspaper Libération and the digital design company Datagif.
+
+On the basis of cooperation, it gathers contributions from nineteen European media outlets (such as Le Monde, Newtral, Pagella Politica, Lead Stories and Faktograf) from thirteen countries in the European Union (including France, Germany, Greece, Northern Ireland - and Ireland - Croatia, Italy, Spain, Portugal, Lithuania, Latvia, Estonia, Denmark and Sweden).
+
+#### What ? (outils, fonctionnement) 
+
+FactCheck EU offers a [website](https://t.co/Den4RgBOus) with **fact-check articles**, investigation pieces, and a **Q&A**.
+
+It has a direct **public interface for questions**, to better grasp the needs of the public. Questions answered include topics such as the funding for FactCheck EU, the creation of the website, etc. Indeed, founders explicitely seek to build trust and credibility on the basis of transparency. 
+
+The articles are published in theme-oriented **categories** (European elections, refugee "crisis"...) and are all **translated at least in English**. They are translated in other languages when deemed relevant; usually the most relevant languages other than English are Spanish and German. 
+
+This choice of translation is made based on criteria such as the level of interest of the partners, the degree of literacy in English in the country of publication and the relevance at the EU level. Also, incendiary  or hate-speech related questions and articles are judged less relevant for translation by the creators of FactCheck EU. 
+
+#### What for ? 
+
+Publishing fact-checks and offering direct answers to the questions of its audience helps FactCheck EU to raise awareness within the civil society (media literacy) as well as providing a reliable, open platform for fact-checkers and media outlets on which to share their information, thereby reaching people throughout the EU and not merely nationally.
+
+#### For whom ?  
+
+FactCheck EU's website is open to all. Partnerships are conducted with European-based fact-checking media outlets.
+
+#### Additional information   
+
+FactCheck EU is partially financed by the Google News Initiative, the Open Society Initiative for Europe (OSIE) and the International Fact-Checking Network (IFCN). The platform was built thanks to a fact-checking innovation grant of the Poynter Institute.
 
 ### 4. [**Debunk.eu**](https://debunk.eu/) (LT : https://demaskuok.lt) 
 
