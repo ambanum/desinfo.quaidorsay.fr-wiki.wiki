@@ -25,6 +25,11 @@ This is a factchecking and debunking platform for all of the French broadcasting
 2. [EUvsDisinfo](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#2-euvsdisinfo)
 3. [FactCheckEU](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#3-factcheck-eu)
 4. [Debunk](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#4-debunkeu-lt--httpsdemaskuoklt)
+5. [Europe Media Monitor](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#5-europe-media-monitor)
+6. [RevealEU](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#6-revealeu) 
+7. [InVID](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#7-invid)
+8. [WeVerify](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#8-weverify)
+9. [Lie Detectors](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#9-lie-detectors)
 
 ### 1. **The Rapid Alert System (RAS)**
 
