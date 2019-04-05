@@ -16,19 +16,7 @@ This is a factchecking and debunking platform for all of the French broadcasting
 
 ## In the EU
 
-### 1. [**Debunk.eu**](https://debunk.eu/) (LT : https://demaskuok.lt) 
-
-Debunk is a Lithuanian-born initiative that aims to "_unite the media, the society and the state to fight against disinformation_".
-
-### 2. [**EUvsDisinfo**](https://euvsdisinfo.eu/) 
-
-Both EUvsDisinfo and its very active Twitter account [@EUvsDisinfo](https://twitter.com/EUvsDisinfo) focus on "pro-Kremlin" disinformation campaigns. Their fact-checking articles are produced, published and shared almost daily and are accessible to all.
-
-### 3. [**FactCheck EU**](https://factcheckeu.info/fr/) 
-
-This is an alliance of thirteen European media.
-
-### 4. **The Rapid Alert System (RAS)**
+### 1. **The Rapid Alert System (RAS)**
 
 The EEAS has set up a Rapid Alert System enabling all Member States to share information and notify one another of disinformation campaigns. 
 
@@ -66,3 +54,15 @@ The RAS is open to EU Member States as well as relevant european and national re
 No classified information is shared on the RAS, which works on the basis of  open source intelligence (OSINT), an information collection and analysis method based on data coming from public, open sources. 
 
 Data is stored on a secure, encrypted server and access to RAS domains is limited to its members and requires two-factor authentication.
+
+### 2. [**EUvsDisinfo**](https://euvsdisinfo.eu/) 
+
+Both EUvsDisinfo and its very active Twitter account [@EUvsDisinfo](https://twitter.com/EUvsDisinfo) focus on "pro-Kremlin" disinformation campaigns. Their fact-checking articles are produced, published and shared almost daily and are accessible to all.
+
+### 3. [**FactCheck EU**](https://factcheckeu.info/fr/) 
+
+This is an alliance of thirteen European media.
+
+### 4. [**Debunk.eu**](https://debunk.eu/) (LT : https://demaskuok.lt) 
+
+Debunk is a Lithuanian-born initiative that aims to "_unite the media, the society and the state to fight against disinformation_".
