@@ -77,7 +77,7 @@ FactCheck EU was built on an initiative of International Fact-Checking Network (
 
 On the basis of cooperation, it gathers contributions from nineteen European media outlets (such as Le Monde, Newtral, Pagella Politica, Lead Stories and Faktograf) from thirteen countries in the European Union (including France, Germany, Greece, Northern Ireland - and Ireland - Croatia, Italy, Spain, Portugal, Lithuania, Latvia, Estonia, Denmark and Sweden).
 
-#### What ? (outils, fonctionnement) 
+#### What ? 
 
 FactCheck EU offers a [website](https://t.co/Den4RgBOus) with **fact-check articles**, investigation pieces, and a **Q&A**.
 
