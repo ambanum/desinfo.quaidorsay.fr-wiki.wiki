@@ -103,13 +103,13 @@ FactCheck EU is partially financed by the Google News Initiative, the Open Socie
 
 Debunk is a Lithuanian-born initiative that aims to "_unite the media, the society and the state to fight against disinformation_".
 
-### 5. [**Europe Media Monitor**]
+### 5. [**Europe Media Monitor**](http://emm.newsbrief.eu/) 
 
-### 6. [**RevealEU]
+### 6. [**RevealEU**](https://revealproject.eu/)
 
-### 7. [**InVID]
+### 7. [**InVID**](https://www.invid-project.eu/)
 
-### 8. [**WeVerify]
+### 8. [**WeVerify**](https://weverify.eu/eu-disinfolab/)
 
-Lie Detectors
+### 9. [**Lie Detectors**](https://lie-detectors.org/fr/)
 
