@@ -18,7 +18,7 @@ This is a factchecking and debunking platform for all of the French broadcasting
 
 ### 1. [**Debunk.eu**](https://debunk.eu/) (LT : https://demaskuok.lt) 
 
-Debunk is a Lithuanian initiative that aims to "_unites the media, the society and the state to fight against disinformation_".
+Debunk is a Lithuanian-born initiative that aims to "_unite the media, the society and the state to fight against disinformation_".
 
 ### 2. [**EUvsDisinfo**](https://euvsdisinfo.eu/) and its very active Twitter account [@EUvsDisinfo](https://twitter.com/EUvsDisinfo) 
 
