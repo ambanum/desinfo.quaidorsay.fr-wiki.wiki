@@ -14,7 +14,7 @@
 7. [InVID](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#7-invid)
 8. [WeVerify](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#8-weverify)
 9. [Lie Detectors](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#9-lie-detectors)
-10. [Truly Media] (https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#10-truly-media)
+10. [Truly Media](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#10-truly-media)
 
 ### 1. **The Rapid Alert System (RAS)**
 
