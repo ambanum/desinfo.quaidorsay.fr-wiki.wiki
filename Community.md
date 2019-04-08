@@ -110,6 +110,36 @@ Debunk is a Lithuanian-born initiative that aims to "_unite the media, the socie
 
 ### 5. [**Europe Media Monitor**](http://emm.newsbrief.eu/) 
 
+#### By whom ?
+
+EMM is an initiative of the Research and development team in the Joint Research Centre of the European Commission. The JRC is no policy-defining Directorate-General but merely suggests tools.
+
+#### What ? 
+
+Europe Media Monitor (EMM) is an analysis system, which gathers _"about 300,000 news articles_" per day in both traditional and social media online worldwide (70 languages). It "_uses advanced information extraction techniques to automatically determine what is being reported in the news, where things are happening, who is involved and what they said_". 
+
+EMM has 3 000 categories or topics based on more than 60 000 keywords. After collection, information goes through a pipeline architecture involving a language detector, a geographical matcher, an entity guesser, the extraction of quotes and the determination of the tonality of the article, among other criteria. 
+
+News are accessible on the [EMM-NewsBrief](http://emm.newsbrief.eu/NewsBrief/clusteredition/fr/latest.html) website and classified by theme, topic or geographical area. EMM-NewsBrief is updated every ten minutes, 24/7. It can analyze the information collected, produce visual presentations and statistics "_ [detect] breaking news and [send] out alerts_".
+
+News are also customizable, which means that users can select specific categories or countries to be shown. Moreover, the Rapid News Service (RNS) can be used by registered organizations "_to further filter the news and to produce their own newsletters [...] in an easy-to-use interface".
+
+These functions are partially accessible on the free EMM app, which allows its users to "_track [...] and follow news on a given topic [...] and see [...] the biggest stories [...] in the world"_. 
+
+#### What for ? 
+
+EMM can be used as a monitoring system, which increases the scope of research for journalists. The main idea driving the concept is information reduction. Its synthetizing functionalities help users save time while broadening their scope of analysis. 
+
+#### For whom ?  
+
+As explained on its website, EMM "_was developed for media analysts, epidemiologists, decision makers and politicians. It is also used by journalists, financial analysts, health experts_" and ordinary citizens.
+
+#### Further information   
+
+The EMM has a section called MediSys, which focuses on medical and health-related topics, issuing alerts and real-time analyses.
+
+
+
 ### 6. [**RevealEU**](https://revealproject.eu/)
 
 ### 7. [**InVID**](https://www.invid-project.eu/)
