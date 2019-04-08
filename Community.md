@@ -184,6 +184,30 @@ The EMM has a section called MediSys, which focuses on medical and health-relate
 
 ### 7. [**InVID**](https://www.invid-project.eu/)
 
+#### By whom ?
+
+InVID is a project co-funded by the European Commission started in January 2016 and achieved in December 2018. 
+
+### What ? 
+
+It focused on video verification of "eyewitness media", with the goal to develop an innovative verification platform "_to detect emerging stories and assess the reliability of newsworthy video files and content spread via social media_". Indeed, editing softwares and content management tools increasingly allow for the spread of fabricated, manipulated, deceiving videos. Content verification is costly and time-consuming for news outlets.
+
+The InVID platform was built to help "_detect, authenticate and check the reliability and accuracy of newsworthy video files and video content spread via social media_".
+
+It works through a verification application, a mobile application, a visual analytics dashboard as well as a verification plug-in (among others) which offer online services for video fragmentation, reverse image search and annotation, a logo detection tool, a context aggregation and analysis tool as well as a rights management service.
+
+#### What for ? 
+
+InVID allows its users to quickly verify video content and make sure that it is rights-cleared and readily available. It helps avoiding the spread (by mistake) of false information or fakes by media outlets. 
+
+#### For whom ?  
+
+Mainly, InVID is useful for "_broadcasters, news agencies, web pure-players, newspapers and publishers_" because it allows them "_to integrate social media content into their news output without struggling to know if they can trust the material or how they can reach the user to ask permission for re-use_".
+
+#### Additional information
+
+One follow-up project of InVID is RevealEU.
+
 ### 8. [**WeVerify**](https://weverify.eu/eu-disinfolab/)
 
 ### 9. [**Lie Detectors**](https://lie-detectors.org/fr/)
