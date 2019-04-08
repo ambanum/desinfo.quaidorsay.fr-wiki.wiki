@@ -229,11 +229,11 @@ WeVerify will also provide an open source platform for "_collaborative, decentra
 
 #### What for?
 
-The main goal of the project is "_ to address the advanced content verification challenges_".
+The main goal of the project is "_to address the advanced content verification challenges_".
 
 #### For whom ?  
 
-Although data should be open and accessible to all, this project is mainly aimed at journalists.
+Although data and perhaps tools should be open and accessible to all, this project is mainly aimed at journalists.
 
 
 ### 9. [**Lie Detectors**](https://lie-detectors.org/fr/)
