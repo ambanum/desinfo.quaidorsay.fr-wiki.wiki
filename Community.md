@@ -263,6 +263,23 @@ This project won the 2018 EU Digital skills award of the European Commission.
 
 ### 10. [**Truly Media**](http://www.truly.media/)
 
+#### By whom ?
+
+Truly Media was co-developed by the [innovation lab](http://ilab.atc.gr/) of the [Athens Technology Center](https://www.atc.gr/) (ATC) as well as [Deutsche Welle Innovation](http://blogs.dw.com/innovation/). With [TruthNest](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Social-bots#2-truthnest), it is one of the two main tools of ATC's iLab in fighting disinformation. Truly Media can be considered as a follow-up project of several other research projects linked to the European Commission. It is funded by the Google Digital News Initiative.
+
+#### What ? 
+
+Truly Media is an online collaboration platform working on the verification of digital content on social networks. 
+Users can monitor social networks, gather information from various sources, collaborate, use effective verification tools, extract and visualize information, etc. Information and content can be organized in collections and shared quickly among users.
+
+#### What for ? 
+
+Truly Media was created to help with the verification of _"digital (user-generated) content residing in social networks and elsewhere_". 
+
+#### For whom ?  
+
+The main targets of the project are journalists and human rights workers and investigators, _ie_ actors who helped in its design and development.
+
 ### 11. [**EU DisinfoLab**](https://www.disinfo.eu/)
 
 #### What ? 
