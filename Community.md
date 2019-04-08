@@ -215,6 +215,27 @@ InVID is a follow-up project of [RevealEU](https://github.com/Ndpnt/desinfo.quai
 
 ### 8. [**WeVerify**](https://weverify.eu/eu-disinfolab/)
 
+#### By whom ?
+
+We Verify (https://weverify.eu/) is an EU co-funded horizon 2020 research and innovation project started in December 2018 and planned to end at the end of November 2021.
+
+#### What ? 
+
+WeVerify focuses on social network analysis and algorithm-supported verification of digital content. 
+It will provide analysis of social media and web content to detect disinformation and ultimately expose misleading and fabricated content "_through micro-targeted debunking and a blockchain-based public database of known fakes_".
+To do so, it will use machine learning, participatory verification and open source algorithms, among other tools and methods.
+
+WeVerify will also provide an open source platform for "_collaborative, decentralised content verification, tracking, and debunking_" as well as a "_digital companion to assist with verification tasks_", datasets and documentation.
+
+#### What for?
+
+The main goal of the project is "_ to address the advanced content verification challenges_".
+
+#### For whom ?  
+
+Although data should be open and accessible to all, this project is mainly aimed at journalists.
+
+
 ### 9. [**Lie Detectors**](https://lie-detectors.org/fr/)
 
 ### 10. [**Truly Media**](http://www.truly.media/)
