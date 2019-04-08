@@ -15,6 +15,7 @@
 8. [WeVerify](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#8-weverify)
 9. [Lie Detectors](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#9-lie-detectors)
 10. [Truly Media](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#10-truly-media)
+11. [EU DisinfoLab](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#11-eu-disinfolab)
 
 ### 1. **The Rapid Alert System (RAS)**
 
@@ -261,6 +262,8 @@ This project won the 2018 EU Digital skills award of the European Commission.
 
 
 ### 10. [**Truly Media**](http://www.truly.media/)
+
+### 11. [**EU DisinfoLab**](https://www.disinfo.eu/)
 
 ## In France
 
