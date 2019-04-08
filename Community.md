@@ -129,7 +129,7 @@ Debunk is a Lithuanian-born initiative that aims to "_unite the media, the socie
 
 Debunk.eu (demaskuok in Lithuanian) is a Lithuania-born initiative led by the [main media outlets](https://debunk.eu/partners/) in Lithuania and composed of journalists, information technology (IT) experts, strategic communcation professionals and volunteers.
 
-### What ? 
+#### What ? 
 
 The initiative unites "_the seven largest media outlets in Lithuania (online, TV, radio) with 90% of national audience coverage_", "_the three StratCom units of the Lithuanian MoD, MFA and armed forces_", researchers, state representatives and volunteers (also known as "elves") including experts _"in foreign, security, cyber, IT, environmental, economic and other affairs_". 
 
