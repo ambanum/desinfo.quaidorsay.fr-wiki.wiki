@@ -188,7 +188,7 @@ The EMM has a section called MediSys, which focuses on medical and health-relate
 
 InVID is a project co-funded by the European Commission started in January 2016 and achieved in December 2018. 
 
-### What ? 
+#### What ? 
 
 It focused on video verification of "eyewitness media", with the goal to develop an innovative verification platform "_to detect emerging stories and assess the reliability of newsworthy video files and content spread via social media_". Indeed, editing softwares and content management tools increasingly allow for the spread of fabricated, manipulated, deceiving videos. Content verification is costly and time-consuming for news outlets.
 
