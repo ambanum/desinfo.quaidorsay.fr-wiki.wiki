@@ -120,9 +120,9 @@ Europe Media Monitor (EMM) is an analysis system, which gathers _"about 300,000 
 
 EMM has 3 000 categories or topics based on more than 60 000 keywords. After collection, information goes through a pipeline architecture involving a language detector, a geographical matcher, an entity guesser, the extraction of quotes and the determination of the tonality of the article, among other criteria. 
 
-News are accessible on the [EMM-NewsBrief](http://emm.newsbrief.eu/NewsBrief/clusteredition/fr/latest.html) website and classified by theme, topic or geographical area. EMM-NewsBrief is updated every ten minutes, 24/7. It can analyze the information collected, produce visual presentations and statistics "_ [detect] breaking news and [send] out alerts_".
+News are accessible on the [EMM-NewsBrief](http://emm.newsbrief.eu/NewsBrief/clusteredition/fr/latest.html) website and classified by theme, topic or geographical area. EMM-NewsBrief is updated every ten minutes, 24/7. It can analyze the information collected, produce visual presentations and statistics "_[detect] breaking news and [send] out alerts_".
 
-News are also customizable, which means that users can select specific categories or countries to be shown. Moreover, the Rapid News Service (RNS) can be used by registered organizations "_to further filter the news and to produce their own newsletters [...] in an easy-to-use interface".
+News are also customizable, which means that users can select specific categories or countries to be shown. Moreover, the Rapid News Service (RNS) can be used by registered organizations "_to further filter the news and to produce their own newsletters [...] in an easy-to-use interface_".
 
 These functions are partially accessible on the free EMM app, which allows its users to "_track [...] and follow news on a given topic [...] and see [...] the biggest stories [...] in the world"_. 
 
