@@ -191,7 +191,7 @@ Mainly, InVID is useful for "_broadcasters, news agencies, web pure-players, new
 
 #### Additional information
 
-One follow-up project of InVID is RevealEU.
+InVID is a follow-up project of RevealEU. WeVerify is a follow-up project of both InVID and RevealEU.
 
 ### 8. [**WeVerify**](https://weverify.eu/eu-disinfolab/)
 
