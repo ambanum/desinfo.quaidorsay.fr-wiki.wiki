@@ -14,6 +14,7 @@
 7. [InVID](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#7-invid)
 8. [WeVerify](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#8-weverify)
 9. [Lie Detectors](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#9-lie-detectors)
+10. [Truly Media] (https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#10-truly-media)
 
 ### 1. **The Rapid Alert System (RAS)**
 
@@ -195,6 +196,8 @@ One follow-up project of InVID is RevealEU.
 ### 8. [**WeVerify**](https://weverify.eu/eu-disinfolab/)
 
 ### 9. [**Lie Detectors**](https://lie-detectors.org/fr/)
+
+### 10. [**Truly Media**](http://www.truly.media/)
 
 ## In France
 
