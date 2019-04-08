@@ -72,7 +72,24 @@ Data is stored on a secure, encrypted server and access to RAS domains is limite
 
 ### 2. [**EUvsDisinfo**](https://euvsdisinfo.eu/) 
 
-Both EUvsDisinfo and its very active Twitter account [@EUvsDisinfo](https://twitter.com/EUvsDisinfo) focus on "pro-Kremlin" disinformation campaigns. Their fact-checking articles are produced, published and shared almost daily and are accessible to all.
+#### By whom ?
+
+_EU versus Disinformation_ is a campaign of the European External Action Service (EEAS) East Stratcom Task Force launched in March 2015. 
+
+#### What ? 
+
+The campaign is supported by a [website](https://euvsdisinfo.eu/news/) as well as several social media accounts ( [Twitter](https://twitter.com/euvsdisinfo) and [Facebook](https://www.facebook.com/EUvsDisinfo/) ).
+EUvsDisinfo focuses on "pro-Kremlin" disinformation campaigns, more precisely "_on key messages carried in the media, which have been identified as providing a partial, distorted or false view or interpretation and spreading key pro-Kremlin messaging_". News are selected based on two criteria: 1) factual falsehood 2) origin and alinement with "_identified pro-Kremlin disinformation messaging_".
+
+Their fact-checking articles are produced, published and shared almost daily and are accessible to all. On the website can be found fact-check and debunk articles, then compiled on a large database of over 5 000 disinformation cases in 18 different languages. Every week since November 2015 is published a [Disinformation Review](https://euvsdisinfo.eu/disinfo-review/) which comprehends said articles as well as news, analyses, studies and reports.
+
+#### What for ? 
+
+The aim of the campaign is to "_better forecast, address and respond to pro-Kremlin disinformation_".
+
+#### For whom ?  
+
+The weekly Disinformation Review and fact-check articles are public and available to all. Moreover, the campaign team "_[briefs] and [trains] EU institutions, Member State governments, journalists and researchers_". Their articles and analyses are "_regularly quoted and used by politicians, governments, state agencies, researchers, think tanks and journalists across Europe and beyond_".
 
 ### 3. [**FactCheck EU**](https://factcheckeu.info/fr/) 
 
