@@ -36,5 +36,14 @@ Exogenous information manipulation orchestrated within a State by foreign State 
 
 Not necessarily false (actually, it is rarely purely fabricated) but rather falsified, counterfeit, or forged information [(1)](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Vocabulary#1).
 
+## Elves
+
+Elves are civilian volunteers fighting against internet trolls and disinformation. They can operate individually as well as form an organised social media community. They act both proactively or reactively. [(2)](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Vocabulary#2)
+
+
 ### (1)
 Source: J.-B. Jeangène Vilmer, A. Escorcia, M. Guillaume, J. Herrera, _Information Manipulation: A Challenge for Our Democracies_, report by the Policy Planning Staff (CAPS) of the Ministry for Europe and Foreign Affairs and the Institute for Strategic Research (IRSEM) of the Ministry for the Armed Forces, Paris, August  2018.
+
+### (2)
+Source: https://debunk.eu/about-elves/
+
