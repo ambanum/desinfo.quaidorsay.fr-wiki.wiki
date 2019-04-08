@@ -214,11 +214,11 @@ Mainly, InVID is useful for "_broadcasters, news agencies, web pure-players, new
 
 InVID is a follow-up project of [RevealEU](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#6-revealeu). [WeVerify](https://weverify.eu/eu-disinfolab/) is a follow-up project of both InVID and [RevealEU](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#6-revealeu).
 
-### 8. [**WeVerify**](https://weverify.eu/eu-disinfolab/)
+### 8. [**WeVerify**](https://weverify.eu/)
 
 #### By whom ?
 
-We Verify (https://weverify.eu/) is an EU co-funded horizon 2020 research and innovation project started in December 2018 and planned to end at the end of November 2021.
+[We Verify](https://weverify.eu/) is an EU co-funded horizon 2020 research and innovation project started in December 2018 and planned to end at the end of November 2021.
 
 #### What ? 
 
@@ -283,7 +283,7 @@ The NGO's work is transparent and open to all. It especially targets actors and 
 
 #### Additional information
 
-Among partner projects of the EU DisinfoLab are WeVerify and [Open Your Eyes](https://www.disinfo.eu/projects/). 
+Among partner projects of the EU DisinfoLab are [WeVerify](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#8-weverify) and [Open Your Eyes](https://www.disinfo.eu/projects/). 
 
 ## In France
 
