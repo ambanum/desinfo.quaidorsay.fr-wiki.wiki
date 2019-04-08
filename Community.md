@@ -1,7 +1,7 @@
 # Actors fighting disinformation
 
-1. [In the EU](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#in-the-eu)
-2. [In France](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#in-france)
+1. [**In the EU**](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#in-the-eu)
+2. [**In France**](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#in-france)
 
 ## In the EU
 
