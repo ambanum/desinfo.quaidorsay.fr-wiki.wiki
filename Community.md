@@ -265,6 +265,26 @@ This project won the 2018 EU Digital skills award of the European Commission.
 
 ### 11. [**EU DisinfoLab**](https://www.disinfo.eu/)
 
+#### What ? 
+
+The EU DisinfoLab is a non-governmental organisation (NGO) based in Brussels, which _"provides innovation and scientific support to civil society actors fighting disinformation_". It studies and exposes online communities by mapping social media clusters and monitor and source disinformation. Its methodology is based on Social Network Analysis (SNA).
+
+The Lab also publishes studies and organizes conferences to initiate and facilitate collaboration, collaboration and sharing of tools and practices between actors (experts, organisations, etc.) countering disinformation internationally.
+
+It also intents to develop a legal framework "_preserving our freedoms while offering a sustainable solution to the disinformation threat_".
+
+#### What for ? 
+
+The broad goal of the NGO is to "_fight disinformation with innovative methodology and scientific support to the counter-disinformation community_" and comprehends raising awareness within the civil society.
+
+#### For whom ?  
+
+The NGO's work is transparent and open to all. It especially targets actors and organizations actively fighting disinformation.
+
+#### Additional information
+
+Among partner projects of the EU DisinfoLab are WeVerify and [Open Your Eyes](https://www.disinfo.eu/projects/). 
+
 ## In France
 
 1. [Les Décodeurs](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Community#1-les-d%C3%A9codeurs)
