@@ -280,6 +280,10 @@ Truly Media was created to help with the verification of _"digital (user-generat
 
 The main targets of the project are journalists and human rights workers and investigators, _ie_ actors who helped in its design and development.
 
+#### Additional information
+
+On 8 April 2019, Truly Media officially announced its collaboration with the European Science Media Hub (ESMH). 
+
 ### 11. [**EU DisinfoLab**](https://www.disinfo.eu/)
 
 #### What ? 
