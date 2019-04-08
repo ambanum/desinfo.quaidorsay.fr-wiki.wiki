@@ -125,6 +125,29 @@ FactCheck EU is partially financed by the Google News Initiative, the Open Socie
 
 Debunk is a Lithuanian-born initiative that aims to "_unite the media, the society and the state to fight against disinformation_".
 
+#### By whom ?
+
+Debunk.eu (demaskuok in Lithuanian) is a Lithuania-born initiative led by the [main media outlets](https://debunk.eu/partners/) in Lithuania and composed of journalists, information technology (IT) experts, strategic communcation professionals and volunteers.
+
+### What ? 
+
+The initiative unites "_the seven largest media outlets in Lithuania (online, TV, radio) with 90% of national audience coverage_", "_the three StratCom units of the Lithuanian MoD, MFA and armed forces_", researchers, state representatives and volunteers (also known as "elves") including experts _"in foreign, security, cyber, IT, environmental, economic and other affairs_". 
+
+It offers a platform for these actors to collaborate in the fight against disinformation in real time. It also has an analytic tool driven by several articifial intelligences (AIs) that "_spots and identifies disinformation within 2 minutes from real time_".
+
+#### What for ? 
+
+The goal of the initiative is to raise awareness in the civil society as well as offering training to the EU and media organizations in order to "_make society more resilient to orchestrated disinformation campaigns_", especially in the context of the upcoming European elections. 
+
+#### For whom ?  
+
+Debunk.eu is open to various types of actors, including within the civil society, that are interested in actively fighting disinformation. It is still open to partnerships "_to make the platform operational cross-language, cross-country_".
+
+#### Additional information
+
+Debunk was funded by the DELFI Group (the biggest online media company in the Baltic States) and the Google Digital News Initiative.
+
+
 ### 5. [**Europe Media Monitor**](http://emm.newsbrief.eu/) 
 
 #### By whom ?
