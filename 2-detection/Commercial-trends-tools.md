@@ -26,7 +26,7 @@ ounts as well as "_discover other influential accounts across all the major soci
 
 This is done through the help of an automated spreadsheet "_ that monitors performance metrics_" for the user's brand(s) on all tracked social platforms.
 
-Crowdtangle is used mostly by journalists and professionals. As described on the website, users comprehend "_newspapers, television stations, digital media outlets, investigative journalists, entertainment companies, sports teams and nonprofits" worldwide.
+Crowdtangle is used mostly by journalists and professionals. As described on the website, users comprehend "_newspapers, television stations, digital media outlets, investigative journalists, entertainment companies, sports teams and nonprofits_" worldwide.
 
 ### 2. [Ezyinsights](https://ezyinsights.com/)
 
