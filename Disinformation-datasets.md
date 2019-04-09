@@ -4,7 +4,7 @@ Several Twitter and Reddit open datasets can be found online [here](https://www.
 
 ### Facebook
 
-- [Ad Library](https://www.facebook.com/ads/archive/) : archives of political advertising (in January 2019: U.S., U.K., B.R.) [Conditions d'indexation](https://www.facebook.com/facebookmedia/blog/indexing-news-pages-on-facebook-for-the-ad-archive).
+- [Ad Library](https://www.facebook.com/ads/archive/) : archives of political advertising (in January 2019: U.S., U.K., B.R.) [Indexation Conditions](https://www.facebook.com/facebookmedia/blog/indexing-news-pages-on-facebook-for-the-ad-archive).
 - [Third Party Fact Checking Tool](https://www.facebook.com/help/publisher/182222309230722)
 
 ### Twitter
@@ -14,9 +14,9 @@ Interesting training can be found [here](https://github.com/warproxxx/Twitter-Bo
 
 **Student projects:** 
 
-1. [Classifier attempt](https://github.com/dylanrandle/troll_classification) ;
-2. [Training attempt](https://github.com/sid-devic/RuTroll) of a neuronal network with a Chrome plug-in ; 
-3. Best-documented [training attempt](https://github.com/Ares513/DetectingTrolls) of a neuronal network ;
+1. [Classifier attempt](https://github.com/dylanrandle/troll_classification)
+2. [Training attempt](https://github.com/sid-devic/RuTroll) of a neuronal network with a Chrome plug-in
+3. Best-documented [training attempt](https://github.com/Ares513/DetectingTrolls) of a neuronal network
 
 
 - [Elections Integrity official dataset](https://about.twitter.com/en_us/values/elections-integrity.html#data): IRA, Iran.
