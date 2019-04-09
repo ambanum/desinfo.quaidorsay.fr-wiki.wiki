@@ -93,4 +93,4 @@ Trendolizer also provides visualizations (graphs) of trends and their rates.
 
 Trendolizer's API allows subscribers to extract all information into JSON-formatted data "_for easy use with a variety of programming/scripting languages_". 
 
-(https://hoax-alert.leadstories.com/3470102-how-a-tattoo-led-us-to-the-macedonian-trucker-delivering-loads-of-fake-news-to-the-internet.html)
+The creator of Trendolizer, Maarten Schenk, is also the co-founder of Lead Stories, a online fact-checking and debunking media outlet which uses the Trendolizer engine to detect and further analyze trending news. A sample of their work can be found [here](https://hoax-alert.leadstories.com/3470102-how-a-tattoo-led-us-to-the-macedonian-trucker-delivering-loads-of-fake-news-to-the-internet.html). It shows how Trendolizer can actually be used in fighting disinformation.
