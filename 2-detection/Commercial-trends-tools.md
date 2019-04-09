@@ -60,6 +60,23 @@ One of several monitoring tools available through Buzzsumo, alerts are sent by e
 
 ### 4. [TrendsMap](https://www.trendsmap.com/)
 
+TrendsMap's name is completely transparent. Although access requires a social media account (Twitter, Facebook or Instagram), TrendsMap focuses exclusively on **Twitter** activity, showing the latest Twitter trending hashtags and topics on a world map. 
+
+More information is available when clicking on the keywords displayed on the map. Then, trend graphs show users the activity related to the keyword both locally and globally, based on the number of tweets in the last day, and the interface directly displays these tweets starting with the most popular ones.
+
+It is also possible to choose a geographical area on the map and zoom in to find what is trending there. Search can go backwards, allowing users to find out where specific top tweets come from.
+
+Analyses can be launched based on hashtags, keywords or phrases, among others. Search results can be filtered by region or language, for instance. 
+
+TrendsMap also provides subscribers with several **analytics** and **visualization** tools, such as interactive heatmaps showing areas where a topic is trending (most tweets about it, within or without a conversation) as well as sentiment (positive or negative) towards a topic.
+
+TrendsMap can produce **detailed statistics on chosen topics** (such as the number of tweets and engagements regarding said topic, the gender repartition of the Twitter users who engaged, their bot activity score, etc.). 
+
+It offers **exhaustive account analytics**, among which are the number of followers and tweets over time, the location of followers and followees (through an interactive map), the accounts with whom interactions are frequent and common, top hashtags and words used in tweets, detailed and time-framed tweet activity, etc.
+
+Subcribers can set detailed alerts for any topic, _"anywhere in the world, and in any language_".
+
+
 ### 5. [Trendolizer](http://www.trendolizer.com/) 
 
 (https://hoax-alert.leadstories.com/3470102-how-a-tattoo-led-us-to-the-macedonian-trucker-delivering-loads-of-fake-news-to-the-internet.html)
