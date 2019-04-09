@@ -79,4 +79,18 @@ Subcribers can set detailed alerts for any topic, _"anywhere in the world, and i
 
 ### 5. [Trendolizer](http://www.trendolizer.com/) 
 
+Trendolizer's main functionality is the display in real time of the **highest trending topics** on the web. 
+
+Its dashboard shows respectively top trending articles, videos, images, tweets and rising topics across online social platforms. It supports various source types ("_SS feeds, HTML scraping, Facebook pages, Twitter searches and subreddits_").
+
+Trendolizer works with an API. It automatically indexes approximately 300 000 new links daily, from thousands of online sources on the internet. It constantly assesses their engagements (number of likes, tweets, pins, video views, shares, etc.) and then calculates their current rate of increase per hour.
+
+The so-tracked links are then stored and open to filtered search. Filters comprehend keywords, source, author, domain, date, language and type.
+
+Users can receive by e-mail alerts of the "biggest Internet trends" or customized alerts according to criteria like the increase rate, keywords, sources, and the number of engagements. They can also pick sites "_to be used as sources and track all new links that appear in them_".
+
+Trendolizer also provides visualizations (graphs) of trends and their rates.
+
+Trendolizer's API allows subscribers to extract all information into JSON-formatted data "_for easy use with a variety of programming/scripting languages_". 
+
 (https://hoax-alert.leadstories.com/3470102-how-a-tattoo-led-us-to-the-macedonian-trucker-delivering-loads-of-fake-news-to-the-internet.html)
