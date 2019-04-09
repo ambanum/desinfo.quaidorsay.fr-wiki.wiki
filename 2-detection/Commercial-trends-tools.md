@@ -9,6 +9,25 @@ Moreover, these tools entirely depend on access to social networks data - which 
 
 ### 1. [Crowdtangle](https://www.crowdtangle.com/)
 
+Crowdtangle was created in 2011 and acquired by Facebook in 2016. Although it is a Facebook partner, relying mostly on Facebook data, it is also available accross Twitter, Instagram and Reddit. 
+
+It has both an online social analytic platform with an API, and a Chrome extension. 
+
+The extension can track accounts who shared a specific link, offers interaction data on them, including commentaries, and monitors "_over two million influential social accounts_".
+
+Out of over a million social media accounts, the Crowdtangle platform displays **news** to which much attention is drawn, "_whether it is an internal viral hit, breaking international news, a heartwarming hyperlocal story, or a competitor's biggest hit of the day_", on a real-time dashboard that is customizable by the user.
+
+It offers the possibility to set **notifications** for weekly digests, viral or referral alerts, or even automated reports - among others. Users can also **track trending topics**.
+
+Crowdtangle also provides users with a set of **customizable visualizations**, case studies and other resources.
+
+In addition, the platform allows users to **analyze** their own acc
+ounts as well as "_discover other influential accounts across all the major social platforms_", and facilitates social referrals.
+
+This is done through the help of an automated spreadsheet "_ that monitors performance metrics_" for the user's brand(s) on all tracked social platforms.
+
+Crowdtangle is used mostly by journalists and professionals. As described on the website, users comprehend "_newspapers, television stations, digital media outlets, investigative journalists, entertainment companies, sports teams and nonprofits" worldwide.
+
 ### 2. [Ezyinsights](https://ezyinsights.com/)
 
 ### 3. [BuzzSumo](https://buzzsumo.com/)
