@@ -24,7 +24,7 @@ Crowdtangle also provides users with a set of **customizable visualizations**, c
 In addition, the platform allows users to **analyze** their own acc
 ounts as well as "_discover other influential accounts across all the major social platforms_", and facilitates social referrals.
 
-This is done through the help of an automated spreadsheet "_ that monitors performance metrics_" for the user's brand(s) on all tracked social platforms.
+This is done through the help of an automated spreadsheet "_that monitors performance metrics_" for the user's brand(s) on all tracked social platforms.
 
 Crowdtangle is used mostly by journalists and professionals. As described on the website, users comprehend "_newspapers, television stations, digital media outlets, investigative journalists, entertainment companies, sports teams and nonprofits_" worldwide.
 
