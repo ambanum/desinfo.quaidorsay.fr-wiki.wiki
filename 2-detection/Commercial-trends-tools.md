@@ -45,6 +45,15 @@ Ezyinsights functions are also partially available through a **Chrome extension*
 
 ### 3. [BuzzSumo](https://buzzsumo.com/)
 
+Buzzsumo is a social analytics tool destined to professionals. Among users are online and traditional media outlets, brands and agencies such as Buzzfeed, Rolling Stone magazine, Vimeo, Spotify and Yahoo! .
+
+It provides insight on content shared accross major social networks such as Twitter, Facebook, LinkedIn, Google Plus and Pinterest, including activity around said content. 
+
+Its search engine allows users to find "_the most shared content for a topic, author or a domain_" on these networks. The search is customizable and searchable data goes back up to 12 months. 
+
+Buzzsumo subscribers can run detailed analysis reports for specific topics (based on data such as the number and network of shares, content length and format, date, etc.) including  domain comparison reports, find influencers and set content alerts. 
+Alerts are sent by e-mail and can be daily digests or instant notifications, and rely on a filter system with at least two criteria, _i.e._ the minimum number of shares and keywords.
+
 ### 4. [TrendsMap](https://www.trendsmap.com/)
 
 ### 5. [Trendolizer](http://www.trendolizer.com/) 
