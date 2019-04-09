@@ -30,6 +30,19 @@ Crowdtangle is used mostly by journalists and professionals. As described on the
 
 ### 2. [Ezyinsights](https://ezyinsights.com/)
 
+Ezyinsights offers services to professionals through two main online platforms available in 4 languages (English, French, German and Italian) and several tools. 
+
+The Ezyinsights **Realtime** online platform allows subscribers to gather news in a faster and more efficient way than traditional methods. Indeed, the platform monitors millions of stories daily, all of which can be filtered according to criteria such as source, time table, keywords, topics, categories, etc.
+
+It is also possible to see how a story is covered and the number engagements it receives using Ezyinsights. Both websites and social platforms are monitored "_to deliver real-time metrics on engagement_". The Ezyinsights **Intelligence** platform can track subscribers overall social performance as well as the performances of competitors. 
+
+Moreover, timetable of best posting times (heatmaps) are available and a "Traﬃc Light" functionality relying on engagement acceleration warns subscribers to post or hold off a post to "_reach maximum potential engagement_".
+
+Ezyinsights also provides services such as consulting services, training sessions, performance review, advice, management meetings, analyses and reports.
+
+Ezyinsights functions are also partially available through a **Chrome extension** (which allows users to see how selected articles are performing on different social media) and a **mobile app** (which sends notifications when filtered news emerge).
+
+
 ### 3. [BuzzSumo](https://buzzsumo.com/)
 
 ### 4. [TrendsMap](https://www.trendsmap.com/)
