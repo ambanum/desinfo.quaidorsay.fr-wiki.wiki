@@ -20,4 +20,6 @@ The overall goal of the bot is to determine as accurately as possible the artifi
 
 ## 2. Detection bot (using [Buzzsumo](https://github.com/ambanum/desinfo.quaidorsay.fr-wiki/wiki/Commercial-trends-tools#3-buzzsumo))
 
-This detection bot uses results provided by Buzzsumo to notify users of suspicious content, _i.e._ possibly disinformation, based on chosen sources (media outlets previously picked directly on Buzzsumo). It provides the name of the source relaying the content, its publication date, title and a short introduction, the total number of engagements with the content as well as the specific number of engagement per social platform. Here, these platforms are Facebook, Twitter, Pinterest and Reddit.
+This detection bot uses results provided by Buzzsumo to notify users of suspicious content, _i.e._ possibly disinformation. 
+
+It is accessible via the "Detection" channel of the website. Results are based on chosen sources (media outlets previously picked directly on Buzzsumo by the user). The bot provides the name of the source relaying the content, its publication date, title and a short introduction, the total number of engagements with the content as well as the specific number of engagement per social platform. Here, these platforms are Facebook, Twitter, Pinterest and Reddit.
