@@ -16,8 +16,8 @@ Another effective method can be the creations of fake hashtags similar to the on
 
 - Capture influential attention
 
-Some bots tag or mention an influential user in a synchronized and repeated way until she or he takes an interest in the content and either reads it (and perhaps believe it) or shares it - without necessarily (proof-)reading it.
+Some bots reply to, tag or mention an influential user in tweets with a link to a disinformation article in a synchronized and repeated way until she or he takes an interest in the content and either reads it (and perhaps believe it) or shares it - without necessarily (proof-)reading it. 
 
 - Immediate sharing
 
-Others retweet content published or shared by an authentic and legitimate account only after a few seconds.
+There are bots made to retweet content published or shared by an account (often authentic and legitimate accounts) only after a few seconds. Strategically, they automatically retweet whatever content is published in order to boost said content and make it viral. It is very likely that these bots work with or are coordinated with the holder(s) of the account whose content is being retweeted.
