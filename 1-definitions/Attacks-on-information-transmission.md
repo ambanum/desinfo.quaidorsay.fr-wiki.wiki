@@ -16,7 +16,7 @@ Another effective method can be the creations of fake hashtags similar to the on
 
 - Capture influential attention
 
-Some bots tag or mention an influential user in a synchronized and repeated way until she or he takes an interest in the content and shares it - without necessarily (proof-)reading it.
+Some bots tag or mention an influential user in a synchronized and repeated way until she or he takes an interest in the content and either reads it (and perhaps believe it) or shares it - without necessarily (proof-)reading it.
 
 - Delegitimize content / accounts
 
