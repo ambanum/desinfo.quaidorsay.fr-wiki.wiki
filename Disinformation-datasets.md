@@ -27,3 +27,7 @@ Interesting training can be found [here](https://github.com/warproxxx/Twitter-Bo
 ## Reddit
 
 - List of [suspicious accounts related to the IRA](https://www.reddit.com/wiki/suspiciousaccounts).
+
+## Fake news
+
+- [Lead Stories](https://trendolizer-picks.leadstories.com) detects the most trending stories from known fake news, satire and prank websites and tries to debunk them as fast as possible. [Methodology](https://leadstories.com/how-we-work.html).
