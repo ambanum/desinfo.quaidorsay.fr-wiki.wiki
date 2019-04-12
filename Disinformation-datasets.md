@@ -2,17 +2,17 @@
 
 Several Twitter and Reddit open datasets can be found online [here](https://www.io-archive.org/).
 
-### Facebook
+## Facebook
 
 - [Ad Library](https://www.facebook.com/ads/archive/) : archives of political advertising (in January 2019: U.S., U.K., B.R.) [Indexation Conditions](https://www.facebook.com/facebookmedia/blog/indexing-news-pages-on-facebook-for-the-ad-archive).
 - [Third Party Fact Checking Tool](https://www.facebook.com/help/publisher/182222309230722)
 
-### Twitter
+## Twitter
 
-- [3 million Russian troll tweets](https://github.com/fivethirtyeight/russian-troll-tweets). 
-Interesting training can be found [here](https://github.com/warproxxx/Twitter-Bot-or-Not). 
+- [3 million Russian troll tweets](https://github.com/fivethirtyeight/russian-troll-tweets).
+Interesting training can be found [here](https://github.com/warproxxx/Twitter-Bot-or-Not).
 
-**Student projects:** 
+**Student projects:**
 
 1. [Classifier attempt](https://github.com/dylanrandle/troll_classification)
 2. [Training attempt](https://github.com/sid-devic/RuTroll) of a neuronal network with a Chrome plug-in
@@ -24,6 +24,6 @@ Interesting training can be found [here](https://github.com/warproxxx/Twitter-Bo
 - [OSoMe](https://botometer.iuni.iu.edu/bot-repository/datasets.html).
 - https://github.com/eldinsahbaz/TwitterBotDetection/tree/master/DataSet
 
-### Reddit
+## Reddit
 
 - List of [suspicious accounts related to the IRA](https://www.reddit.com/wiki/suspiciousaccounts).
