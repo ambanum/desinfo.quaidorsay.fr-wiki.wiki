@@ -4,9 +4,14 @@
 
 Intentional and massive dissemination of false or biased news for hostile political purposes, including  the weakening or destabilization of democratic debate [(1)](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Vocabulary#1).
 
-## Disinformation
+### Disinformation
 
 Disinformation is a form of information manipulation. It relies on the spread of deliberately false or misleading information with the aim of producing an effect. It is not to be mistaken for misinformation, which is unintentional.
+
+### Fake news
+
+Not necessarily false (actually, it is rarely purely fabricated) but rather falsified, counterfeit, or forged information [(1)](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Vocabulary#1).
+
 
 ## Campaign _(disinformation campaign)_
 
@@ -31,10 +36,6 @@ Web user who posts provocative messages, content or comments in forums or speech
 ## Interference
 
 Exogenous information manipulation orchestrated within a State by foreign State actors.
-
-## Fake news
-
-Not necessarily false (actually, it is rarely purely fabricated) but rather falsified, counterfeit, or forged information [(1)](https://github.com/Ndpnt/desinfo.quaidorsay.fr-wiki/wiki/Vocabulary#1).
 
 ## Elves
 
