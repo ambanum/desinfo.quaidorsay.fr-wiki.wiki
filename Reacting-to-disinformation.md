@@ -4,7 +4,7 @@ NewsGuard Technologies has developed a free browser extension, NewsGuard, which 
 
 Journalists, editors and analysts at NewsGuard rate and review when possible "_thousands of news and information websites_" based on the repeated publication of false content, the responsibility of the gathering and presentation of information, error correction or clarification, the differentiation between news and opinion, the deceptiveness of headlines, the disclosure of ownership and financing, the clarity of ad labels, the level of information about content supervisors as well as the level of information given about content providers.
 
-NewsGuard classifies websites in either *platforms*, *satires*, *reds* or *greens*.
+NewsGuard classifies websites in either **platforms**, **satires**, **reds** or **greens**.
 
 Platforms are sites that are hard to define according to transparency or credibility criteria. They primarily host non-vetted user-generated content but their reliability is difficult to assess. As to satires, they are not "real news websites" but may have a humoristic purpose, for instance.
 
