@@ -1,3 +1,9 @@
+* #### [1.](https://github.com/ambanum/desinfo.quaidorsay.fr-wiki/wiki/Reacting-to-disinformation#newsguard-technologies)
+* #### [2.](https://github.com/ambanum/desinfo.quaidorsay.fr-wiki/wiki/Reacting-to-disinformation#elves)
+* #### [3.](https://github.com/ambanum/desinfo.quaidorsay.fr-wiki/wiki/Reacting-to-disinformation#correct-the-record)
+* #### [4.](https://github.com/ambanum/desinfo.quaidorsay.fr-wiki/wiki/Reacting-to-disinformation#judiciary)
+
+
 ## NewsGuard Technologies
 
 NewsGuard Technologies has developed a free browser extension, NewsGuard, which rates websites according to their transparency and credibility.
