@@ -1,9 +1,9 @@
-* #### [1.NewsGuard Tech](https://github.com/ambanum/desinfo.quaidorsay.fr-wiki/wiki/Reacting-to-disinformation#newsguard-technologies)
-* #### [2. Elves](https://github.com/ambanum/desinfo.quaidorsay.fr-wiki/wiki/Reacting-to-disinformation#elves)
-* #### [3. Correct the record](https://github.com/ambanum/desinfo.quaidorsay.fr-wiki/wiki/Reacting-to-disinformation#correct-the-record)
-* #### [4. Judiciary](https://github.com/ambanum/desinfo.quaidorsay.fr-wiki/wiki/Reacting-to-disinformation#judiciary)
-* #### [5. Denial](https://github.com/ambanum/desinfo.quaidorsay.fr-wiki/wiki/Reacting-to-disinformation#denial)
-* #### [6. 3PFCT](https://github.com/ambanum/desinfo.quaidorsay.fr-wiki/wiki/Reacting-to-disinformation#3PFCT)
+* [1. NewsGuard Tech](https://github.com/ambanum/desinfo.quaidorsay.fr-wiki/wiki/Reacting-to-disinformation#newsguard-technologies)
+* [2. Elves](https://github.com/ambanum/desinfo.quaidorsay.fr-wiki/wiki/Reacting-to-disinformation#elves)
+* [3. Correct the record](https://github.com/ambanum/desinfo.quaidorsay.fr-wiki/wiki/Reacting-to-disinformation#correct-the-record)
+* [4. Judiciary](https://github.com/ambanum/desinfo.quaidorsay.fr-wiki/wiki/Reacting-to-disinformation#judiciary)
+* [5. Denial](https://github.com/ambanum/desinfo.quaidorsay.fr-wiki/wiki/Reacting-to-disinformation#denial)
+* [6. 3PFCT](https://github.com/ambanum/desinfo.quaidorsay.fr-wiki/wiki/Reacting-to-disinformation#3PFCT)
 
 
 ## NewsGuard Technologies
