@@ -51,4 +51,10 @@ More information as to the usefulness and effectiveness of correction in hinderi
 
 ## Denial
 
+Quickly denying one's involvement or responsibility in an event or domain can be a way for an actor to counter the effects of the spread of disinformation. Given that in interference occurrences, disinformation campaigns often aim at weakening or destabilizing powerful and / or state instances, a direct denial reaction can be appropriate. 
+
+For instance, in March 2019, several Algerian media outlets (including _observalgerie.com_ and _algeriepatriotique.com_ ) spread the fake news that France was suspending visa delivery for Algerian natives. The French Consulate in Algeria publicly reacted the same day. 
+
+It is difficult to assess the efficiency of such denials but direct reactions can help discredit disinformation-spreading outlets, instances and individuals as well as facilitate the work and action of fact-checkers.
+
 ## Facebooks' 3PFCT
